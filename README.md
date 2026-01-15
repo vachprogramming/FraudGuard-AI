@@ -12,9 +12,6 @@ In banking, new users present a **"Cold Start"** problem: we have no history to 
 3.  **Explainability:** Uses **SHAP** values to generate human-readable explanations for *why* a transaction was flagged.
 
 ## 🏗️ Architecture
-![Architecture](https://via.placeholder.com/800x400?text=Rules+Engine+-->+XGBoost+Model+-->+SHAP+Explainer)
-
-* **Input:** Transaction Data (Amount, Time, Distance)
 * **Feature Engineering:** Interaction Features (Amount × Night), Time-Cyclical encoding.
 * **Model:** XGBoost Classifier (Trained on Synthetic Data with SMOTE).
 * **Interface:** Streamlit Dashboard (Frontend) + FastAPI (Backend Logic).
